@@ -1,0 +1,3 @@
+-- DCL Commands
+    -- Grant 
+    -- Revoke
